@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мамочке – с Днем матери!</title>
+<meta name="description" content="Сайт-подарок для самой любимой мамы, Светланы.">
+<link rel="preload" href="assets/fonts/cormorant-garamond-cyrillic-600-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/montserrat-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ========== ФОН: мягкое свечение и лепестки ========== -->
+<div class="bg-glow" aria-hidden="true">
+  <span class="glow glow--1"></span>
+  <span class="glow glow--2"></span>
+  <span class="glow glow--3"></span>
+</div>
+<div class="petals" id="petals" aria-hidden="true"></div>
+
+<!-- ========== МУЗЫКА ========== -->
+<button class="sound" id="sound" type="button" aria-pressed="false" title="Включить музыку">
+  <span class="sound__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span class="sound__label" id="soundLabel">Музыка</span>
+</button>
+<audio id="audio" preload="metadata" loop></audio>
+
+<!-- ========== ОБЛОЖКА ========== -->
+<header class="hero" id="top">
+  <div class="hero__inner">
+    <p class="hero__eyebrow">с любовью, только для тебя</p>
+    <h1 class="hero__name"><span class="hero__line">Светлана</span></h1>
+    <p class="hero__sub">С Днем матери, мамочка</p>
+
+    <div class="hero__ornament" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+
+    <p class="hero__lead">
+      Есть один человек, без которого ничего бы не было –<br class="only-desktop">
+      ни этого дня, ни меня. Это ты.
+    </p>
+
+    <button class="cta" id="startBtn" type="button">
+      <span class="cta__heart" aria-hidden="true">❤</span>
+      Открыть подарок
+    </button>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span>листай дальше</span>
+      <i></i>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ========== ФОТО-ОТКРЫТКА ========== -->
+  <section class="section photo-section reveal" id="photo">
+    <div class="polaroid-stack">
+      <div class="polaroid polaroid--back polaroid--b1" aria-hidden="true"></div>
+      <div class="polaroid polaroid--back polaroid--b2" aria-hidden="true"></div>
+
+      <figure class="polaroid polaroid--main">
+        <span class="polaroid__tape" aria-hidden="true"></span>
+        <div class="polaroid__frame">
+          <img src="assets/mama.jpg" alt="Мама Светлана" id="mamaPhoto">
+        </div>
+        <figcaption class="polaroid__caption">моя мама – мой дом</figcaption>
+      </figure>
+
+      <span class="doodle doodle--heart" aria-hidden="true">♡</span>
+      <span class="doodle doodle--arrow" aria-hidden="true">↝</span>
+    </div>
+
+    <div class="photo-copy">
+      <p class="kicker">Светлана</p>
+      <h2 class="title">Самая&nbsp;красивая</h2>
+      <p>
+        У тебя самая теплая улыбка на свете и самые добрые глаза.
+        В них я всегда находил спокойствие, когда весь мир казался
+        слишком громким.
+      </p>
+      <p>
+      </p>
+      <p class="signature">твой самый благодарный ребенок</p>
+    </div>
+  </section>
+
+  <!-- ========== 10 ПРИЧИН ========== -->
+  <section class="section reasons reveal" id="reasons">
+    <p class="kicker">без тебя не было бы ничего</p>
+    <h2 class="title">Десять причин сказать тебе спасибо</h2>
+
+    <ul class="cards">
+      <li class="card"><span class="card__num">01</span><h3>За дом</h3><p>Место, куда всегда хочется вернуться.</p></li>
+      <li class="card"><span class="card__num">02</span><h3>За заботу</h3><p>За то, что за нами всеми заботишься.</p></li>
+      <li class="card"><span class="card__num">03</span><h3>За веру</h3><p>Ты веришь в меня всегда-всегда.</p></li>
+      <li class="card"><span class="card__num">04</span><h3>За терпение</h3><p>За все мои глупости, которые ты прощала молча. И не очень молча.</p></li>
+      <li class="card"><span class="card__num">05</span><h3>За уроки</h3><p>Кроме русского и математики ты научила меня доброте. Ее нет в учебниках.</p></li>
+      <li class="card"><span class="card__num">06</span><h3>За силу</h3><p>Я видел(а), как ты устаешь – и все равно улыбаешься.</p></li>
+      <li class="card"><span class="card__num">07</span><h3>За ночи</h3><p>За все бессонные, когда я болел, а ты следила за мной.</p></li>
+      <li class="card"><span class="card__num">08</span><h3>За смех</h3><p>Твой смех – лучший саундтрек.</p></li>
+      <li class="card"><span class="card__num">09</span><h3>За красоту</h3><p>С годами ты становишься только красивее.</p></li>
+      <li class="card"><span class="card__num">10</span><h3>Просто за то</h3><p>Что ты – моя мама. Этого одного уже достаточно для огромного счастья.</p></li>
+    </ul>
+  </section>
+
+  <!-- ========== КОНВЕРТ С ПИСЬМОМ ========== -->
+  <section class="section letter reveal" id="letter">
+    <p class="kicker">это письмо не влезло в конверт</p>
+    <h2 class="title">Письмо тебе</h2>
+
+    <div class="envelope-wrap">
+      <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-label="Открыть письмо">
+        <span class="envelope__back"></span>
+        <span class="envelope__paper"><span>С днем матери,<br>Светлана ❤</span></span>
+        <span class="envelope__front"></span>
+        <span class="envelope__flap"></span>
+        <span class="envelope__seal">С</span>
+      </button>
+      <p class="envelope-hint" id="envelopeHint">нажми на конверт</p>
+    </div>
+
+    <article class="letter-paper" id="letterPaper" hidden>
+      <p class="letter__hi">Дорогая моя мамочка,</p>
+      <p>
+        Если бы я мог выбирать кто будет моей мамой - я бы все равно выбрал тебя.
+      </p>
+      <p>
+        Прости меня за дни, когда я бываю злой или плохо себя веду. 
+        Прости за резкие слова, сказанные на эмоциях. 
+        Я тебя очень сильно люблю.
+      </p>
+      <p>
+		Ты самая-самая лучшая мама на свете.
+		Мы с Машей и папой очень сильно тебя любим, и рады что ты у нас есть.
+      </p>
+      <p>
+        С прзадником, любимая Мама!!!
+      </p>
+      <p class="letter__hi">Мы тебя очень любим!</p>
+      <p class="letter__sign">Твой Максим, Маша и муж<br><span>с любовью – всегда</span></p>
+      <button class="letter__fold" id="foldBtn" type="button">сложить обратно</button>
+    </article>
+  </section>
+
+  <!-- ========== МУЗЫКАЛЬНАЯ КАРТОЧКА ========== -->
+  <section class="section music reveal" id="music">
+    <div class="music-card">
+      <div class="music-card__art" aria-hidden="true">
+        <span class="vinyl"></span>
+        <span class="note">♪</span>
+      </div>
+      <div class="music-card__body">
+        <p class="kicker">Твоя любимая песня</p>
+        <h2 class="title title--sm">Дима Билан</h2>
+        <p class="music-card__hint" id="trackStatus">
+          Здесь зазвучит песня, которую ты любишь.
+        </p>
+        <div class="music-card__row">
+          <button class="mini" id="playBtn" type="button">▶ Включить</button>
+          <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="bar"><span id="barFill"></span></div>
+        <p class="music-card__note" id="trackNote">
+          Положи свой любимый трек в папку <code>assets</code> с названием
+          <code>pesnya.mp3</code> – и он заиграет сам.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ФИНАЛ ========== -->
+  <section class="section finale reveal" id="finale">
+    <div class="finale__inner">
+      <p class="finale__small">самое главное – напоследок</p>
+      <h2 class="finale__big">Спасибо,<br>что ты есть.</h2>
+      <p class="finale__txt">с Днем матери, мама</p>
+      <button class="cta cta--ghost" id="hugBtn" type="button">
+        <span class="cta__heart" aria-hidden="true">♡</span>
+        Обнять крепко-крепко
+      </button>
+      <p class="finale__counter"><span id="hugCount">0</span>&nbsp;объятий отправлено</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Сделано с любовью – специально для тебя, Мама.</p>
+  <a href="#top" class="footer__up">наверх ↑</a>
+</footer>
+
+<!-- Модальное окно «обнять» -->
+<div class="modal" id="hugModal" hidden>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="hugTitle">
+    <button class="modal__close" id="hugClose" type="button" aria-label="Закрыть">×</button>
+    <div class="modal__heart" aria-hidden="true">🤗</div>
+    <h3 id="hugTitle">Обнимаю!</h3>
+    <p><br>Ты – самая лучшая мама на свете.</p>
+    <button class="mini" id="hugAgain" type="button">обнять еще раз</button>
+  </div>
+</div>
+
+<!-- Карточка «добавь песню» -->
+<div class="modal" id="trackModal" hidden>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="trackTitle">
+    <button class="modal__close" id="trackClose" type="button" aria-label="Закрыть">×</button>
+    <h3 id="trackTitle">Где песня? ♪</h3>
+    <p class="modal__lead">Чтобы зазвучала музыка, положи аудиофайл в проект:</p>
+    <ol class="modal__steps">
+      <li>Возьми свой любимый трек Стаса Пьехи (купленный или сохраненный файл).</li>
+      <li>Переименуй его в <code>pesnya.mp3</code>.</li>
+      <li>Положи в папку <code>assets</code> рядом с <code>index.html</code>.</li>
+      <li>Обнови страницу – песня появится в плеере.</li>
+    </ol>
+    <p class="modal__hint">Не получается? Скажи мне – подключу сам.</p>
+  </div>
+</div>
+
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
+
